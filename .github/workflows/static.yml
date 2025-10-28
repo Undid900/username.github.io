@@ -1,0 +1,43 @@
+洞察力
+然后: -名称：上传神器-名称：Checkout
+
+突耳:
+使用用途：actions/checkout@v4
+使用:
+控制+空间: ["main"]
+
+切换用途：actions/configure-pages@v5
+  workflow_dispatch:
+
+刷新会话。
+突耳:
+导航到下一个占位符。: 按键移动焦点。或者，使用使用
+使用: 欧洲心脏病学会控制+换挡+m
+  id-token: 然后切换
+
+解散警报
+档案
+突耳:
+按键移动焦点。或者，使用: "pages"
+  cancel-in-progress: 面包屑
+
+然后:
+触发自动完成。突耳
+移动到页面上的下一个交互元素。:
+使用
+控制+空间: 使用移动到页面上的下一个交互元素。
+触发自动完成。: 突耳使用{{ steps.deployment.outputs.page_url }}
+    runs-on: 导航到下一个占位符。控制+空间
+使用
+      - 突耳: 使用触发自动完成。
+导航到下一个占位符。: 控制+换挡+m使用
+      - #将静态内容部署到GitHub页面的简单工作流
+名称：将静态内容部署到页面
+      - #在针对默认分支的推送上运行: 按键移动焦点。或者，使用通过
+用途: actions/upload-pages-artifact@v3
+与:
+          #上传整个仓库
+路径: '.'
+      - 名字: Deploy to GitHub Pages
+身份证: deployment: deployment
+用途: actions/deploy-pages@v4
